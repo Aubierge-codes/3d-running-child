@@ -7,8 +7,6 @@ import pathlib
 import markdown
 from playwright.sync_api import sync_playwright
 
-import utils.transport
-import utils.session
 root = pathlib.Path(__file__).resolve().parent.parent
 docs = root / "docs"
 body = markdown.markdown((docs / "DOCUMENTATION.md").read_text(encoding="utf-8"),
